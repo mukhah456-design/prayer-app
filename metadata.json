@@ -1,0 +1,8 @@
+
+{
+  "name": "Noor - Modern Prayer Times",
+  "description": "A beautiful, modern, and fast prayer time application with real-time location detection and AI-powered spiritual insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
